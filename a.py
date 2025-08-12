@@ -1,0 +1,11 @@
+from tkinter import*
+T=Tk()
+T.title("sample window")
+T.geometry('300x300')
+L=Label(text="Hello user",fg="blue",bg='green')
+B=Button(text="click me",bg='red',fg='yellow')
+E=Entry(fg="red",bg='white',width=50)
+L.pack()
+B.pack()
+E.pack()
+T.mainloop()
